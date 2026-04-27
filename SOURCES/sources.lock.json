@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "File-BaseDir-0.09.tar.gz",
+      "gost12": "f8943f5f4d0a9798d95378ce1cc73b9b8bde57a41cc9d6777002aeb63c285164",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "File-BaseDir-0.09.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-BaseDir-0.09.tar.gz",
+      "sha256": "6da6f7281562ac8f11ef1a3af6aedb51c41182b60f1f122ced0079efd92967d9",
+      "size": 21508,
+      "token": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-BaseDir-0.09.tar.gz",
+      "wanted": "File-BaseDir-0.09.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-File-BaseDir",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.09-1",
+    "name": "perl-File-BaseDir",
+    "release": "1",
+    "version": "0.09"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-File-BaseDir.spec",
+    "gost12": "51116e677c6485549ea49522e645ea6d568b95d6dc451f2bb94f312dbcce9b47",
+    "preprocessed_sha256": "2339c8a361dd2184e86de12a2c7aba583141321b53bcb660ce81dd383f825229",
+    "sha256": "fb0ba30ba59bbbffc7c4932dd1c21210cc90f1682ac58eeb06c47ad4ae04ad6f"
+  }
+}

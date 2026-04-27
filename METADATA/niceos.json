@@ -1,0 +1,100 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-file-basedir:perl-file-basedir:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "make",
+      "perl",
+      "perl(ExtUtils::MakeMaker) >= 6.76"
+    ],
+    "Requires": [
+      "perl(IPC::System::Simple)"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-File-BaseDir@0.09-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0bac73e4c368bb1d184745da5524aa63434c91cf0237ae093d5b842421d0668a",
+  "metadata_format": 2,
+  "package_dir": "perl-File-BaseDir",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-File-BaseDir.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "File-BaseDir-0.09.tar.gz",
+        "gost12": "f8943f5f4d0a9798d95378ce1cc73b9b8bde57a41cc9d6777002aeb63c285164",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "File-BaseDir-0.09.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-BaseDir-0.09.tar.gz",
+        "sha256": "6da6f7281562ac8f11ef1a3af6aedb51c41182b60f1f122ced0079efd92967d9",
+        "size": 21508,
+        "token": "https://cpan.metacpan.org/authors/id/P/PL/PLICEASE/File-BaseDir-0.09.tar.gz",
+        "wanted": "File-BaseDir-0.09.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.09-1",
+    "gost12": "51116e677c6485549ea49522e645ea6d568b95d6dc451f2bb94f312dbcce9b47",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-File-BaseDir",
+    "preprocessed_sha256": "2339c8a361dd2184e86de12a2c7aba583141321b53bcb660ce81dd383f825229",
+    "release": "1",
+    "sha256": "fb0ba30ba59bbbffc7c4932dd1c21210cc90f1682ac58eeb06c47ad4ae04ad6f",
+    "summary": "Freedesktop.org base directory specification",
+    "url": "https://metacpan.org/release/File-BaseDir",
+    "version": "0.09"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}
